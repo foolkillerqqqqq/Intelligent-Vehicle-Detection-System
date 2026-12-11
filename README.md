@@ -12,7 +12,7 @@
 <p align="center">
 <img width="853" height="594" alt="硬件电路图" src="https://github.com/user-attachments/assets/70a7baf2-09b1-4918-b5de-91e8255e367b" />
 </p>
-[物料清单(16).xlsx](https://github.com/user-attachments/files/36242307/16.xlsx)
+(https://github.com/user-attachments/files/36242307/物料清单(16)16.xlsx)
 
 
 ## 项目需求
