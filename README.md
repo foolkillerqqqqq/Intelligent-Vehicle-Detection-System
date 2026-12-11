@@ -8,7 +8,8 @@
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/3c1e25d6-0ee4-4ee6-9c71-94b2e68325b5" />
 </p>
 
-
+## 项目原理图
+[基于STM32的车载二氧化碳监测系统.pdf](https://github.com/user-attachments/files/36242142/STM32.pdf)
 
 ## 项目需求
 
