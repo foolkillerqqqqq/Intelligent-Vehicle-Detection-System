@@ -9,8 +9,9 @@
 </p>
 
 ## 项目原理图
-[基于STM32的车载二氧化碳监测系统.pdf](https://github.com/user-attachments/files/36242142/STM32.pdf)
-
+<p align="center">
+<img width="853" height="594" alt="硬件电路图" src="https://github.com/user-attachments/assets/70a7baf2-09b1-4918-b5de-91e8255e367b" />
+</p>
 [物料清单.xlsx](https://github.com/user-attachments/files/36242226/default.xlsx)
 
 ## 项目需求
